@@ -1,0 +1,9 @@
+Url,Title,Sensitivity,ExternalSharing,LastActivity,Owners,Guests,EveryoneLinks
+https://contoso-demo.sharepoint.com/sites/HR-Payroll,HR Payroll,Highly Confidential,ExistingGuests,2026-12-01,hana.demo@example.com|active,,
+https://contoso-demo.sharepoint.com/sites/Legal-Contracts,Legal Contracts,Confidential,Anyone,2026-11-20,lena.demo@example.com|active,counsel.demo@example.org|Edit,
+https://contoso-demo.sharepoint.com/sites/Project-Falcon,Project Falcon,General,NewAndExistingGuests,2026-12-10,pat.demo@example.com|active,vendor.demo@example.org|Edit;auditor.demo@example.org|Read,
+https://contoso-demo.sharepoint.com/sites/Marketing-Assets,Marketing Assets,General,Disabled,2026-12-15,mia.demo@example.com|active,,Shared Documents/Brand Kit.zip|View;Shared Documents/Pricing 2026.xlsx|Edit
+https://contoso-demo.sharepoint.com/sites/Old-Intranet,Old Intranet,General,Disabled,2023-02-14,former.employee.demo@example.com|disabled,,
+https://contoso-demo.sharepoint.com/sites/Team-Offsite-2022,Team Offsite 2022,General,Disabled,2022-09-30,sam.demo@example.com|active,,
+https://contoso-demo.sharepoint.com/sites/Finance-Archive,Finance Archive,Confidential,Disabled,2024-05-02,,,
+https://contoso-demo.sharepoint.com/sites/IT-Helpdesk,IT Helpdesk,General,Disabled,2026-12-18,ivy.demo@example.com|active;ian.demo@example.com|active,,

@@ -1,0 +1,147 @@
+{
+  "tenant": "contoso-demo (synthetic)",
+  "sites": [
+    {
+      "url": "https://contoso-demo.sharepoint.com/sites/HR-Payroll",
+      "title": "HR Payroll",
+      "sensitivity": "Highly Confidential",
+      "externalSharing": "ExistingGuests",
+      "lastActivity": "2026-12-01",
+      "owners": [
+        {
+          "upn": "hana.demo@example.com",
+          "active": true
+        }
+      ],
+      "guests": [],
+      "everyoneLinks": []
+    },
+    {
+      "url": "https://contoso-demo.sharepoint.com/sites/Legal-Contracts",
+      "title": "Legal Contracts",
+      "sensitivity": "Confidential",
+      "externalSharing": "Anyone",
+      "lastActivity": "2026-11-20",
+      "owners": [
+        {
+          "upn": "lena.demo@example.com",
+          "active": true
+        }
+      ],
+      "guests": [
+        {
+          "email": "counsel.demo@example.org",
+          "permission": "Edit"
+        }
+      ],
+      "everyoneLinks": []
+    },
+    {
+      "url": "https://contoso-demo.sharepoint.com/sites/Project-Falcon",
+      "title": "Project Falcon",
+      "sensitivity": "General",
+      "externalSharing": "NewAndExistingGuests",
+      "lastActivity": "2026-12-10",
+      "owners": [
+        {
+          "upn": "pat.demo@example.com",
+          "active": true
+        }
+      ],
+      "guests": [
+        {
+          "email": "vendor.demo@example.org",
+          "permission": "Edit"
+        },
+        {
+          "email": "auditor.demo@example.org",
+          "permission": "Read"
+        }
+      ],
+      "everyoneLinks": []
+    },
+    {
+      "url": "https://contoso-demo.sharepoint.com/sites/Marketing-Assets",
+      "title": "Marketing Assets",
+      "sensitivity": "General",
+      "externalSharing": "Disabled",
+      "lastActivity": "2026-12-15",
+      "owners": [
+        {
+          "upn": "mia.demo@example.com",
+          "active": true
+        }
+      ],
+      "guests": [],
+      "everyoneLinks": [
+        {
+          "path": "Shared Documents/Brand Kit.zip",
+          "permission": "View"
+        },
+        {
+          "path": "Shared Documents/Pricing 2026.xlsx",
+          "permission": "Edit"
+        }
+      ]
+    },
+    {
+      "url": "https://contoso-demo.sharepoint.com/sites/Old-Intranet",
+      "title": "Old Intranet",
+      "sensitivity": "General",
+      "externalSharing": "Disabled",
+      "lastActivity": "2023-02-14",
+      "owners": [
+        {
+          "upn": "former.employee.demo@example.com",
+          "active": false
+        }
+      ],
+      "guests": [],
+      "everyoneLinks": []
+    },
+    {
+      "url": "https://contoso-demo.sharepoint.com/sites/Team-Offsite-2022",
+      "title": "Team Offsite 2022",
+      "sensitivity": "General",
+      "externalSharing": "Disabled",
+      "lastActivity": "2022-09-30",
+      "owners": [
+        {
+          "upn": "sam.demo@example.com",
+          "active": true
+        }
+      ],
+      "guests": [],
+      "everyoneLinks": []
+    },
+    {
+      "url": "https://contoso-demo.sharepoint.com/sites/Finance-Archive",
+      "title": "Finance Archive",
+      "sensitivity": "Confidential",
+      "externalSharing": "Disabled",
+      "lastActivity": "2024-05-02",
+      "owners": [],
+      "guests": [],
+      "everyoneLinks": []
+    },
+    {
+      "url": "https://contoso-demo.sharepoint.com/sites/IT-Helpdesk",
+      "title": "IT Helpdesk",
+      "sensitivity": "General",
+      "externalSharing": "Disabled",
+      "lastActivity": "2026-12-18",
+      "owners": [
+        {
+          "upn": "ivy.demo@example.com",
+          "active": true
+        },
+        {
+          "upn": "ian.demo@example.com",
+          "active": true
+        }
+      ],
+      "guests": [],
+      "everyoneLinks": []
+    }
+  ]
+}
